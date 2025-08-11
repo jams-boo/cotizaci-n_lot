@@ -1,0 +1,188 @@
+#cliente-container {
+    max-width: 90%;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#cliente-title {
+    margin-bottom: 1.5rem;
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+}
+
+#cliente-search {
+    display: block;
+    margin: 0 auto 2rem auto;
+    padding: 12px;
+    width: 100%;
+    max-width: 500px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#cliente-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+#cliente-table th,
+#cliente-table td {
+    border: 1px solid #ccc;
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 16px;
+}
+
+#cliente-table th {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+#cliente-table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+#cliente-btn-info {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 14px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#cliente-btn-info:hover {
+    background-color: #0056b3;
+}
+
+#btn-info,
+#btn-cerrar {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#btn-info {
+    background-color: #007BFF;
+    color: white;
+}
+
+#btn-cerrar {
+    background-color: #dc3545;
+    color: white;
+}
+
+
+  :root{
+    --c-borde:#000;
+    --fs:12px;
+  }
+  .tabla { border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; font-size: var(--fs); color:#000; }
+  .tabla th, .tabla td { border:1px solid var(--c-borde); padding:3px 6px; vertical-align: top; }
+  .nowrap { white-space: nowrap; }
+  .t-center { text-align:center; }
+  .t-bold   { font-weight:bold; }
+  .sin-borde { border:0 !important; }
+  .celda-input { width:100%; border:0; padding:3px 6px; font-size: var(--fs); box-sizing: border-box; outline:none; }
+  .mini { border-collapse: collapse; width: 100%; }
+  .mini td { border:1px solid #000; padding:4px 6px; text-align:center; font-weight:bold; }
+  .radio-wrap { display:inline-flex; align-items:center; gap:4px; }
+  .radio-wrap input { margin:0; width:13px; height:13px; }
+
+  /* Contenedor general para establecer la fuente y el tamaño base */
+  .acceptance-container-wrapper {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      color: #000;
+      max-width: 1700px; /* Ancho máximo para el formulario */
+      margin: 20px;
+  }
+  
+  /* Estilos de la tabla principal que contiene todo el diseño */
+  .acceptance-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #f2f2f2; /* Color de fondo gris claro del contenedor */
+      border: 1px solid black;   /* Borde principal del contenedor */
+  }
+
+  .acceptance-table td {
+      padding: 2px 6px;
+      vertical-align: bottom; /* Clave para alinear las etiquetas con la base de los campos */
+  }
+
+  /* Celda del Título Principal */
+  .title-cell {
+      font-weight: bold;
+      text-align: center;
+      font-size: 1.1em;
+      padding-top: 8px;
+      padding-bottom: 8px;
+  }
+
+  /* Celda del Subtítulo/Instrucción */
+  .subtitle-cell {
+      text-align: center;
+      font-size: 0.95em;
+      line-height: 1.2;
+      padding-bottom: 12px;
+  }
+  
+  /* Celdas que contienen etiquetas de texto como "Orden de S/C" */
+  .label-cell {
+      padding-bottom: 8px; /* Espacio inferior para que el texto se alinee con los inputs */
+  }
+
+  /* Celdas que simulan un campo de entrada con borde */
+  .input-cell-bordered {
+      border: 1px solid black;
+      background-color: white;
+      text-align: center;
+      padding: 6px;
+      font-size: 0.9em;
+  }
+
+  /* Celdas usadas para crear las líneas de firma y fecha */
+  .line-cell {
+      border-bottom: 1px solid black;
+  }
+
+  /* Estilos específicos para la sección "CONTRATO N°" */
+  .contract-label-cell {
+      background-color: #e6eaf1; /* Tono de azul claro de la imagen */
+      border: 1px solid black;
+      border-right: none; /* El borde derecho lo añade la celda contigua */
+      text-align: center;
+      padding: 6px;
+      font-size: 0.9em;
+      font-weight: 500;
+      white-space: nowrap; /* Evita que el texto se parta en dos líneas */
+  }
+  .contract-input-cell {
+      background-color: white;
+      border: 1px solid black;
+  }
+
+  /* Estilos para la sección inferior de "Acuerdos" */
+  .agreements-label-cell {
+      padding-top: 15px; /* Crea un espacio vertical separador */
+      padding-bottom: 4px;
+  }
+  .long-input-cell {
+      height: 28px;
+      background-color: white;
+      border: 1px solid black;
+      padding: 0; /* Se resetea el padding para que no afecte la altura */
+  }
+  
+
+  
